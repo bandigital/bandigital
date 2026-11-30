@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <img src="logo.svg" width="120" alt="BAN Digital logo">
+</p>
 
-<!--
-**bandigital/bandigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">BAN Digital</h1>
+<p align="center"><b>Breaking All Norms.</b></p>
 
-Here are some ideas to get you started:
+We are a team of developers and designers building digital products that break the rules.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What we do
+
+- **Web & e-commerce**: websites, online stores, web apps
+- **3D Studio**: 3D scenes, product visuals, interactive viewers
+- **Real Estate 3D/VR**: virtual apartment tours and cutaways
+- **Mobile applications**
+- **Branding**
+
+### Links
+
+- Website: https://www.bandigital.xyz
+- Email: bandigital1@gmail.com
+- Telegram: https://t.me/+996709814873
+- WhatsApp: https://wa.me/971582015007
