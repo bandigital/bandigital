@@ -23,7 +23,12 @@
 | **3D Viewer** | Apartment cutaway, chair configurator, your own .glb models | [demo](https://bandigital.github.io/3d-viewer/) · [code](https://github.com/bandigital/3d-viewer) |
 | **Floor-plan planner** | A 3D house built from a 2D floor plan, with finishes and furniture | [demo](https://bandigital.github.io/3d-viewer/planner/) |
 | **Dentition Viewer** | 32 teeth and gums in 3D with three health states | [demo](https://bandigital.github.io/dentition-viewer/) · [code](https://github.com/bandigital/dentition-viewer) |
+| **Villa Living Room** | One interior rendered in Blender in six lighting scenes | [view](https://bandigital.github.io/bandigital-website/#work) · [all scenes](https://bandigital.github.io/bandigital-website/assets/villa/sheet.jpg) |
 | **Weather App** | Weather now, 24 hours and 7 days for any city | [demo](https://bandigital.github.io/weather-app/) · [code](https://github.com/bandigital/weather-app) |
+
+<p align="center">
+  <a href="https://bandigital.github.io/bandigital-website/#work"><img src="https://raw.githubusercontent.com/bandigital/bandigital-website/main/assets/villa/combined.jpg" alt="Villa living room, rendered in Blender" width="100%"></a>
+</p>
 
 ## Services
 
